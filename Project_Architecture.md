@@ -14,22 +14,22 @@ This portfolio follows a **Static Single-Page Application (SPA)** architecture. 
 
 ```
 ┌─────────────────────────────────────────────────┐
-│                   Browser                        │
+│                   Browser                       │
 ├─────────────────────────────────────────────────┤
-│  Personal_Portfolio.html                         │
+│  Personal_Portfolio.html                        │
 │  ┌─────────────┬──────────────┬───────────────┐ │
-│  │  Structure   │   Styling    │  Behavior      │ │
-│  │  (HTML5)     │  (CSS3)      │  (Vanilla JS)  │ │
+│  │  Structure  │   Styling    │  Behavior     │ │
+│  │  (HTML5)    │  (CSS3)      │  (Vanilla JS) │ │
 │  └──────┬──────┴──────┬───────┴───────┬───────┘ │
-│         │             │               │          │
+│         │             │               │         │
 │  Semantic     Design System   IntersectionObserver│
-│  Sections     CSS Variables   Mobile Menu Toggle  │
-│  SEO Tags     Responsive BPs  Scroll Navbar      │
+│  Sections     CSS Variables   Mobile Menu Toggle│
+│  SEO Tags     Responsive BPs  Scroll Navbar     │
 ├─────────────────────────────────────────────────┤
-│              External CDN Resources              │
+│              External CDN Resources             │
 │  ┌──────────────────┐  ┌──────────────────────┐ │
-│  │  Google Fonts     │  │  Font Awesome 6.4    │ │
-│  │  (Inter)          │  │  (Icons)             │ │
+│  │  Google Fonts    │  │  Font Awesome 6.4    │ │
+│  │  (Inter)         │  │  (Icons)             │ │
 │  └──────────────────┘  └──────────────────────┘ │
 └─────────────────────────────────────────────────┘
 ```
@@ -211,8 +211,8 @@ Desktop (>900px)          Tablet (600-900px)       Mobile (<600px)
 
 ```
 ┌─────────────┐     ┌─────────────────┐     ┌───────────┐
-│   GitHub     │────→│  GitHub Pages    │────→│  Browser  │
-│   Repo       │     │  (Static Host)   │     │  (Client) │
+│   GitHub    │────→│  GitHub Pages   │────→│  Browser  │
+│   Repo      │     │  (Static Host)  │     │  (Client) │
 └─────────────┘     └─────────────────┘     └───────────┘
         │
         │  CDN (cached)
