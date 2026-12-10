@@ -1,6 +1,6 @@
 # Anshul Das | Data analytics and machine learning
 
-A static portfolio presenting eight public projects, internship experience and a receipt extraction case study. The project links lead to the source repositories. The featured chart reports correct totals from 100 held-out receipts. [Benchmark results](https://github.com/AnshulDas007/Receipt-Extraction-Benchmark/blob/main/docs/RESULTS.md)
+A static portfolio presenting seven selected projects, internship experience and a receipt extraction case study. The project links lead to the source repositories. The featured chart reports correct totals from 100 held-out receipts. [Benchmark results](https://github.com/AnshulDas007/Receipt-Extraction-Benchmark/blob/main/docs/RESULTS.md)
 
 ## Run on any computer
 
@@ -10,7 +10,7 @@ Download the ZIP from GitHub, extract it, then open `index.html` in a browser. K
 
 GitHub Pages supports public repositories on GitHub Free. In this repository go to **Settings → Pages → Build and deployment**. Choose **Deploy from a branch**, select **main** and **/ (root)**, then save. Wait for the Pages deployment to finish and open **Visit site**. Future pushes to main update the site.
 
-The expected address is `https://anshuldas007.github.io/Personal-Portfolio/`. A visitor can open it on a phone, tablet or computer without GitHub or developer tools. Hosting and the provided github.io address are free on this plan. Buying a custom domain is optional. [GitHub Pages overview](https://docs.github.com/en/pages/getting-started-with-github-pages/what-is-github-pages) · [Usage limits](https://docs.github.com/en/pages/getting-started-with-github-pages/github-pages-limits)
+After publication, use this link: [Anshul’s portfolio](https://anshuldas007.github.io/Personal-Portfolio/). A visitor can open it on a phone, tablet or computer without GitHub or developer tools. Hosting and the provided github.io address are free on this plan. Buying a custom domain is optional. [GitHub Pages overview](https://docs.github.com/en/pages/getting-started-with-github-pages/what-is-github-pages) · [Usage limits](https://docs.github.com/en/pages/getting-started-with-github-pages/github-pages-limits)
 
 ## Check a change
 
