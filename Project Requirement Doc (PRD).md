@@ -4,7 +4,7 @@ A hiring manager should be able to identify Anshulâ€™s focus, inspect a projectâ
 
 | Phase | Deliverable | Acceptance |
 | --- | --- | --- |
-| Inventory | Descriptions based on public repositories | Eight project links resolve to their respective repo names. |
+| Inventory | Descriptions based on public repositories | Seven featured project links resolve to their respective repo names. |
 | Presentation | Introduction, education, internships, project grid, benchmark case study and contact | Results use the published sample size and scoring definitions. Missing private assets do not block navigation. |
 | Portability | Static homepage and responsive navigation | Direct file opening and serving under a repository subpath work. The old homepage remains a usable bookmark. |
 | Publication | Documented GitHub Pages setup | A successful Pages deployment and verified HTTPS response are required before calling the site live. |
