@@ -1,2 +1,7 @@
 # Profile photo (private)
 Profile_photo.png
+
+.venv/
+.env
+.DS_Store
+PROGRESS_TRACKER.md
