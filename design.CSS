@@ -909,14 +909,14 @@ ul {
 }
 
 /* ===== Scroll Animations ===== */
-.reveal {
+.reveal-enabled .reveal {
   opacity: 0;
   transform: translateY(30px);
   transition: opacity 0.8s cubic-bezier(0.25, 0.46, 0.45, 0.94),
               transform 0.8s cubic-bezier(0.25, 0.46, 0.45, 0.94);
 }
 
-.reveal.revealed {
+.reveal-enabled .reveal.revealed {
   opacity: 1;
   transform: translateY(0);
 }
@@ -1061,4 +1061,23 @@ ul {
 
 ::-webkit-scrollbar-thumb:hover {
   background: var(--accent);
+}
+.benchmark-figure {
+  width: min(100%, 350px);
+  margin: 0;
+  padding: 1.5rem;
+  background: var(--bg-card);
+  border: 1px solid var(--border-glass);
+  border-radius: var(--radius-lg);
+  text-align: left;
+}
+.benchmark-figure figcaption { margin-bottom: 1rem; }
+.benchmark-figure div { display: grid; grid-template-columns: 5rem 1fr 2rem; align-items: center; gap: .5rem; }
+.benchmark-figure meter { width: 100%; }
+.source-link { color: var(--accent); text-decoration: underline; text-underline-offset: .2em; }
+.case-study-card > .source-link { display: inline-block; margin-top: 1.5rem; }
+@media (max-width: 900px) { .hero-content { flex-direction: column; } }
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  *, *::before, *::after { animation: none !important; transition: none !important; }
 }
