@@ -86,7 +86,7 @@ a:focus-visible { outline: 2px solid currentColor; outline-offset: 4px; }
     letter-spacing: -.065em;
     margin: 20px 0 22px -.055em;
 }
-.hero-title span { font-weight: 300; margin-inline-start: .055em; }
+.hero-title span { margin-inline-start: .055em; }
 .hero-description { color: #d7cfbd; max-width: 50ch; font-size: clamp(1rem,1.2vw,1.125rem); line-height: 1.5; letter-spacing: -.027em; }
 .btn-primary { margin-top: 24px; border-radius: 4px; font-weight: 600; font-size: .9rem; min-height: 46px; }
 .portrait-plate {
