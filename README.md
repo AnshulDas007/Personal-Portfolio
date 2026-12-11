@@ -1,10 +1,10 @@
 # Anshul Das | Data analytics and machine learning
 
-A static portfolio presenting seven selected projects, internship experience and a receipt extraction case study. The project links lead to the source repositories. The homepage pairs a framed portrait with examples of analytics, forecasting and applied AI work. The receipt case study reports results from 100 held-out receipts. [Benchmark results](https://github.com/AnshulDas007/Receipt-Extraction-Benchmark/blob/main/docs/RESULTS.md)
+A static portfolio presenting seven selected projects, internship experience and a receipt extraction case study. The project links lead to the source repositories. A portrait introduction leads into a featured receipt benchmark and six additional projects. The featured study shows how many receipt totals each approach recovered. The receipt case study reports results from 100 held-out receipts. [Benchmark results](https://github.com/AnshulDas007/Receipt-Extraction-Benchmark/blob/main/docs/RESULTS.md)
 
 ## Run on any computer
 
-Download the ZIP from GitHub, extract it, then open `index.html` in a browser. Keep `design.CSS` and the `assets` folder alongside it, including their capitalization. Alternatively, clone the repo with Git. No installation or build is required. HTML, CSS and browser JavaScript power the page. The page uses system fonts and a bundled WebP portrait, so the design also works offline.
+Download the ZIP from GitHub, extract it, then open `index.html` in a browser. Keep `design.CSS` and the `assets` folder alongside it, including their capitalization. Alternatively, clone the repo with Git. No installation or build is required. HTML, CSS and browser JavaScript power the page. The Manrope typeface, its open font license and the WebP portrait are bundled in `assets/`, so the design also works offline.
 
 ## Share a public link
 
