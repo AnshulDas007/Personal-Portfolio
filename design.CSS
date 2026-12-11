@@ -171,7 +171,7 @@ a:focus-visible { outline: 2px solid currentColor; outline-offset: 4px; }
 .edu-details p { margin-top: 2px; color: #d7cfbd; font-size: .9375rem; }
 .timeline-date { font-size: .9rem; }
 @media (min-width: 641px) {
-    .about-skills { margin-block-start: 4px; }
+    .about-skills { margin-block-start: 12px; }
 }
 @media (min-width: 1100px) {
     .capabilities { display: grid; grid-template-columns: 9rem 1fr; gap: 12px 20px; }
