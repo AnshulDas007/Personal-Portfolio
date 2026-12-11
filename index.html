@@ -15,9 +15,9 @@
     <a class="skip-link" href="#content">Skip to content</a>
     <nav class="navbar" aria-label="Portfolio">
         <div class="nav-links">
-            <a href="#projects">Projects</a>
             <a href="#about">About</a>
             <a href="#experience">Experience</a>
+            <a href="#projects">Projects</a>
         </div>
         <a href="#contact" class="nav-cta">Get in touch <span aria-hidden="true">↗</span></a>
     </nav>
@@ -41,67 +41,6 @@
         <div class="hero-foot">
             <span class="availability">Open to early-career roles</span>
             <span class="education-line">BITS Pilani <span aria-hidden="true">/</span> B.E. Chemical Engineering</span>
-        </div>
-    </section>
-
-    <!-- ===== Projects Section ===== -->
-    <section class="section" id="projects">
-        <div class="section-header">
-            <h2 class="section-title">Selected projects</h2>
-        </div>
-
-        <div class="projects-grid">
-            <article class="project-card featured">
-                <div class="project-subtitle">Applied AI evaluation</div>
-                <h3 class="project-title"><a class="source-link" href="https://github.com/AnshulDas007/Receipt-Extraction-Benchmark">Receipt Extraction Benchmark</a></h3>
-                <p class="project-desc">I compared rules, a local LLM and a hybrid using identical OCR text. Rules recovered more dates, while the LLM recovered more totals.</p>
-                <div class="project-tags"><span>Python</span><span>Tesseract</span><span>Qwen</span></div>
-                <a class="case-link" href="#case-study">Read the case study <span aria-hidden="true">→</span></a>
-                <figure class="result-figure">
-                    <figcaption>Correct receipt totals <small>100 held-out receipts</small></figcaption>
-                    <dl>
-                        <div><dt>Rules</dt><dd><meter min="0" max="100" value="54" aria-label="Rules">54</meter>54</dd></div>
-                        <div><dt>Local LLM</dt><dd><meter min="0" max="100" value="67" aria-label="Local LLM">67</meter>67</dd></div>
-                        <div><dt>Hybrid</dt><dd><meter min="0" max="100" value="72" aria-label="Hybrid">72</meter>72</dd></div>
-                    </dl>
-                </figure>
-            </article>
-            <article class="project-card">
-                <div class="project-subtitle">Business intelligence</div>
-                <h3 class="project-title"><a class="source-link" href="https://github.com/AnshulDas007/Online-Retail-Sales-Analytics-Dashboard">Online Retail Sales Analytics</a></h3>
-                <p class="project-desc">Cleaned over a million retail transaction records and analyzed product, customer and revenue trends in SQL and Power BI.</p>
-                <div class="project-tags"><span>Python</span><span>SQL</span><span>Power BI</span></div>
-            </article>
-            <article class="project-card">
-                <div class="project-subtitle">Document search</div>
-                <h3 class="project-title"><a class="source-link" href="https://github.com/AnshulDas007/Agentic-Deep-Research-Copilot">Agentic Deep Research Copilot</a></h3>
-                <p class="project-desc">Built a research assistant that retrieves passages from academic PDFs and uses them to ground answers in source documents.</p>
-                <div class="project-tags"><span>LangGraph</span><span>FastAPI</span><span>ChromaDB</span></div>
-            </article>
-            <article class="project-card">
-                <div class="project-subtitle">Time series</div>
-                <h3 class="project-title"><a class="source-link" href="https://github.com/AnshulDas007/Time-Series-Energy-Forecasting-LSTM-">LSTM Time Series Energy Forecasting</a></h3>
-                <p class="project-desc">Forecast household electricity consumption with a stacked LSTM and evaluate its predictions using MAE, RMSE and MAPE.</p>
-                <div class="project-tags"><span>Python</span><span>Keras</span><span>LSTM</span></div>
-            </article>
-            <article class="project-card">
-                <div class="project-subtitle">Computer vision</div>
-                <h3 class="project-title"><a class="source-link" href="https://github.com/AnshulDas007/ASL-Hand-Gesture-Recognition-using-CNN">ASL Hand Gesture Recognition</a></h3>
-                <p class="project-desc">Classify static hand gestures from Sign MNIST with a convolutional network and inspect training and validation curves.</p>
-                <div class="project-tags"><span>Python</span><span>TensorFlow</span><span>Keras</span></div>
-            </article>
-            <article class="project-card">
-                <div class="project-subtitle">Relational database design</div>
-                <h3 class="project-title"><a class="source-link" href="https://github.com/AnshulDas007/Hotel-Management-System">Hotel Management System</a></h3>
-                <p class="project-desc">Model reservations, rooms and payments across nine tables, with PL/SQL procedures and triggers for hotel operations.</p>
-                <div class="project-tags"><span>SQL</span><span>PL/SQL</span></div>
-            </article>
-            <article class="project-card">
-                <div class="project-subtitle">Payment systems simulation</div>
-                <h3 class="project-title"><a class="source-link" href="https://github.com/AnshulDas007/UPI_Payment_Gateway">UPI Payment Gateway Simulation</a></h3>
-                <p class="project-desc">Explore a simulated multi-bank payment flow with QR codes, Python sockets and a transaction ledger.</p>
-                <div class="project-tags"><span>Python</span><span>Sockets</span><span>Cryptography</span></div>
-            </article>
         </div>
     </section>
 
@@ -195,6 +134,67 @@
             </div>
         </section>
     </div>
+
+    <!-- ===== Projects Section ===== -->
+    <section class="section" id="projects">
+        <div class="section-header">
+            <h2 class="section-title">Selected projects</h2>
+        </div>
+
+        <div class="projects-grid">
+            <article class="project-card featured">
+                <div class="project-subtitle">Applied AI evaluation</div>
+                <h3 class="project-title"><a class="source-link" href="https://github.com/AnshulDas007/Receipt-Extraction-Benchmark">Receipt Extraction Benchmark</a></h3>
+                <p class="project-desc">I compared rules, a local LLM and a hybrid using identical OCR text. Rules recovered more dates, while the LLM recovered more totals.</p>
+                <div class="project-tags"><span>Python</span><span>Tesseract</span><span>Qwen</span></div>
+                <a class="case-link" href="#case-study">Read the case study <span aria-hidden="true">→</span></a>
+                <figure class="result-figure">
+                    <figcaption>Correct receipt totals <small>100 held-out receipts</small></figcaption>
+                    <dl>
+                        <div><dt>Rules</dt><dd><meter min="0" max="100" value="54" aria-label="Rules">54</meter>54</dd></div>
+                        <div><dt>Local LLM</dt><dd><meter min="0" max="100" value="67" aria-label="Local LLM">67</meter>67</dd></div>
+                        <div><dt>Hybrid</dt><dd><meter min="0" max="100" value="72" aria-label="Hybrid">72</meter>72</dd></div>
+                    </dl>
+                </figure>
+            </article>
+            <article class="project-card">
+                <div class="project-subtitle">Business intelligence</div>
+                <h3 class="project-title"><a class="source-link" href="https://github.com/AnshulDas007/Online-Retail-Sales-Analytics-Dashboard">Online Retail Sales Analytics</a></h3>
+                <p class="project-desc">Cleaned over a million retail transaction records and analyzed product, customer and revenue trends in SQL and Power BI.</p>
+                <div class="project-tags"><span>Python</span><span>SQL</span><span>Power BI</span></div>
+            </article>
+            <article class="project-card">
+                <div class="project-subtitle">Document search</div>
+                <h3 class="project-title"><a class="source-link" href="https://github.com/AnshulDas007/Agentic-Deep-Research-Copilot">Agentic Deep Research Copilot</a></h3>
+                <p class="project-desc">Built a research assistant that retrieves passages from academic PDFs and uses them to ground answers in source documents.</p>
+                <div class="project-tags"><span>LangGraph</span><span>FastAPI</span><span>ChromaDB</span></div>
+            </article>
+            <article class="project-card">
+                <div class="project-subtitle">Time series</div>
+                <h3 class="project-title"><a class="source-link" href="https://github.com/AnshulDas007/Time-Series-Energy-Forecasting-LSTM-">LSTM Time Series Energy Forecasting</a></h3>
+                <p class="project-desc">Forecast household electricity consumption with a stacked LSTM and evaluate its predictions using MAE, RMSE and MAPE.</p>
+                <div class="project-tags"><span>Python</span><span>Keras</span><span>LSTM</span></div>
+            </article>
+            <article class="project-card">
+                <div class="project-subtitle">Computer vision</div>
+                <h3 class="project-title"><a class="source-link" href="https://github.com/AnshulDas007/ASL-Hand-Gesture-Recognition-using-CNN">ASL Hand Gesture Recognition</a></h3>
+                <p class="project-desc">Classify static hand gestures from Sign MNIST with a convolutional network and inspect training and validation curves.</p>
+                <div class="project-tags"><span>Python</span><span>TensorFlow</span><span>Keras</span></div>
+            </article>
+            <article class="project-card">
+                <div class="project-subtitle">Relational database design</div>
+                <h3 class="project-title"><a class="source-link" href="https://github.com/AnshulDas007/Hotel-Management-System">Hotel Management System</a></h3>
+                <p class="project-desc">Model reservations, rooms and payments across nine tables, with PL/SQL procedures and triggers for hotel operations.</p>
+                <div class="project-tags"><span>SQL</span><span>PL/SQL</span></div>
+            </article>
+            <article class="project-card">
+                <div class="project-subtitle">Payment systems simulation</div>
+                <h3 class="project-title"><a class="source-link" href="https://github.com/AnshulDas007/UPI_Payment_Gateway">UPI Payment Gateway Simulation</a></h3>
+                <p class="project-desc">Explore a simulated multi-bank payment flow with QR codes, Python sockets and a transaction ledger.</p>
+                <div class="project-tags"><span>Python</span><span>Sockets</span><span>Cryptography</span></div>
+            </article>
+        </div>
+    </section>
 
     <!-- ===== Case Study Section ===== -->
     <div class="case-study-bg">
