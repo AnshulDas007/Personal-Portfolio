@@ -154,13 +154,26 @@ a:focus-visible { outline: 2px solid currentColor; outline-offset: 4px; }
 
 .about-grid, .case-study-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 32px clamp(32px,7vw,112px); }
 .hero-greeting, #about .section-title, #case-study .section-label { font-size: calc(.85 * clamp(2.25rem, 4.5vw, 4.5rem)); }
-.about-subtitle { margin-top: 12px; font-size: clamp(1.125rem, 1.8vw, 1.625rem); line-height: 1.4; }
-.about-text p:first-child { font-size: clamp(1.25rem,2vw,2rem); letter-spacing: -.04em; line-height: 1.45; margin-bottom: 20px; }
-.about-grid h3, .cs-block h3 { font-size: 1.25rem; letter-spacing: -.035em; }
-.capabilities dt { margin-top: 12px; font-weight: 650; }
-.capabilities dd, .edu-details p, .timeline-date { font-size: .9rem; }
+#about .section-header { margin-bottom: clamp(20px, 2vw, 28px); }
+.about-grid { align-items: start; column-gap: clamp(32px, 5vw, 72px); }
+.about-subtitle { margin-top: 12px; font-size: clamp(1.25rem, 1.7vw, 1.5rem); font-weight: 500; line-height: 1.35; letter-spacing: -.025em; }
+.about-text { max-width: 58ch; color: #d7cfbd; font-size: clamp(1rem, 1.2vw, 1.125rem); line-height: 1.65; }
+.about-text p + p { margin-top: 16px; }
+.about-text strong { color: var(--text); font-weight: 650; }
+.about-grid h3 { font-size: clamp(1.25rem, 1.7vw, 1.5rem); font-weight: 600; line-height: 1.35; letter-spacing: -.025em; }
+.cs-block h3 { font-size: 1.25rem; letter-spacing: -.035em; }
+.capabilities { margin-top: 16px; }
+.capabilities dt, .edu-details h4 { font-size: 1rem; font-weight: 600; line-height: 1.45; }
+.capabilities dd { margin-top: 4px; color: #d7cfbd; font-size: 1rem; line-height: 1.55; }
+.capabilities dd + dt { margin-top: 16px; }
 .about-education { margin-top: 32px; }
-.edu-item { padding-top: 16px; }
+.edu-item { margin-top: 16px; }
+.edu-details p { margin-top: 2px; color: #d7cfbd; font-size: .9375rem; }
+.timeline-date { font-size: .9rem; }
+@media (min-width: 1100px) {
+    .capabilities { display: grid; grid-template-columns: 9rem 1fr; gap: 12px 20px; }
+    .capabilities dd, .capabilities dd + dt { margin-top: 0; }
+}
 .timeline-card { display: grid; grid-template-columns: 1fr 1.65fr; gap: 24px; }
 .timeline-role { font-size: 1.5rem; letter-spacing: -.045em; font-weight: 600; line-height: 1.25; }
 .timeline-date { display: block; margin-top: 12px; }
