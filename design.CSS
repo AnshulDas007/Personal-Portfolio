@@ -111,8 +111,7 @@ a:focus-visible { outline: 2px solid currentColor; outline-offset: 4px; }
 .section { padding-block: clamp(44px,5.5vw,80px); }
 #about, #experience, #projects, #case-study { padding-block-end: 0; }
 #experience { padding-block-start: clamp(32px, 4vw, 56px); }
-#projects, #case-study { padding-block-start: clamp(48px, calc(5vw + 8px), 80px); }
-#contact { padding-block-start: clamp(40px, 5vw, 72px); }
+#projects, #case-study, #contact { padding-block-start: clamp(48px, calc(5vw + 8px), 80px); }
 .section-header { margin-bottom: clamp(24px,3.5vw,54px); }
 .section-title { font-size: clamp(2.25rem,4.5vw,4.5rem); font-weight: 480; line-height: 1.06; letter-spacing: -.045em; text-wrap: balance; }
 .section-label { display: block; margin-bottom: 18px; font-weight: 500; line-height: 1.08; letter-spacing: -.04em; }
