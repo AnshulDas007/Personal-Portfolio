@@ -168,11 +168,39 @@ a:focus-visible { outline: 2px solid currentColor; outline-offset: 4px; }
 .case-study-bg { background: var(--surface); }
 #case-study .section-title { max-width: 18ch; }
 .case-study-card > a { display: inline-block; margin-top: 32px; font-weight: 650; }
-#contact { display: grid; grid-template-columns: 1fr 1.1fr; gap: 24px; }
+#contact .section-header { margin-bottom: 24px; }
 .contact-content { max-width: 52ch; }
 .contact-links { margin: 16px 0; }
 .contact-link { font-size: clamp(1.125rem,2.4vw,2rem); letter-spacing: -.035em; }
-.contact-socials { display: flex; gap: 20px; }
+.contact-socials { display: flex; gap: 12px; }
+.social-link {
+    display: inline-grid;
+    place-items: center;
+    width: 48px;
+    height: 48px;
+    border: 1px solid var(--line);
+    border-radius: 50%;
+    color: var(--text);
+    background: #f3e7cc09;
+    transition: transform .3s var(--ease), background-color .3s var(--ease),
+                color .3s var(--ease), border-color .3s var(--ease);
+}
+.social-link:focus-visible, .social-link:active {
+    color: var(--surface);
+    background-color: var(--text);
+    border-color: var(--text);
+    outline-color: var(--text);
+}
+@media (hover: hover) {
+    .social-link:hover {
+        color: var(--surface);
+        background-color: var(--text);
+        border-color: var(--text);
+    }
+}
+@media (hover: hover) and (prefers-reduced-motion: no-preference) {
+    .social-link:hover { transform: translateY(-3px); }
+}
 .footer { padding: 24px 0; }
 
 @keyframes arrive { from { opacity: 0; transform: translateY(14px); } to { opacity: 1; transform: none; } }
@@ -197,9 +225,8 @@ a:focus-visible { outline: 2px solid currentColor; outline-offset: 4px; }
     .hero-title { margin-block: 10px 16px; font-size: clamp(3.5rem,14vw,5rem); }
     .hero-description { font-size: 1.125rem; }
     .btn-primary { margin-top: 16px; }
-    .projects-grid, .featured, .timeline-card, .about-grid, .case-study-grid, #contact { grid-template-columns: 1fr; }
+    .projects-grid, .featured, .timeline-card, .about-grid, .case-study-grid { grid-template-columns: 1fr; }
     .result-figure { grid-column: 1; grid-row: auto; margin-top: 24px; padding: 20px 0 0; }
-    #contact .section-header { margin: 0; }
 }
 @media (prefers-reduced-motion: reduce) {
     :root { scroll-behavior: auto; }
