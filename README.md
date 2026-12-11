@@ -1,10 +1,10 @@
 # Anshul Das | Data analytics and machine learning
 
-A static portfolio presenting seven selected projects, internship experience and a receipt extraction case study. The project links lead to the source repositories. The featured chart reports correct totals from 100 held-out receipts. [Benchmark results](https://github.com/AnshulDas007/Receipt-Extraction-Benchmark/blob/main/docs/RESULTS.md)
+A static portfolio presenting seven selected projects, internship experience and a receipt extraction case study. The project links lead to the source repositories. The homepage pairs a framed portrait with examples of analytics, forecasting and applied AI work. The receipt case study reports results from 100 held-out receipts. [Benchmark results](https://github.com/AnshulDas007/Receipt-Extraction-Benchmark/blob/main/docs/RESULTS.md)
 
 ## Run on any computer
 
-Download the ZIP from GitHub, extract it, then open `index.html` in a browser. Keep `design.CSS` alongside it, including its capitalization. Alternatively, clone the repo with Git. No installation or build is required. HTML, CSS and browser JavaScript power the page. Google Fonts and Font Awesome use external CDNs, so offline visitors may see fallback fonts and missing decorative icons.
+Download the ZIP from GitHub, extract it, then open `index.html` in a browser. Keep `design.CSS` and the `assets` folder alongside it, including their capitalization. Alternatively, clone the repo with Git. No installation or build is required. HTML, CSS and browser JavaScript power the page. The page uses system fonts and a bundled WebP portrait, so the design also works offline.
 
 ## Share a public link
 
@@ -14,6 +14,8 @@ After publication, use this link: [Anshul’s portfolio](https://anshuldas007.gi
 
 ## Check a change
 
-Open the homepage on a wide and a narrow viewport. Confirm the mobile navigation opens and closes, the case-study anchor reaches the report, and each project title points to its own repository. Check the old `Personal_Portfolio.html` bookmark opens the homepage. Compare any changes to the reported metrics with the linked benchmark.
+Open the homepage on a wide and a narrow viewport. Confirm the three section links remain centered and clear of the contact button, the portrait loads, the page respects reduced motion, the case-study anchor reaches the report, and each project title points to its own repository. Check the old `Personal_Portfolio.html` bookmark opens the homepage. Compare any changes to the reported metrics with the linked benchmark.
 
 [Requirements](Project%20Requirement%20Doc%20%28PRD%29.md) · [Architecture](Project%20Architecture.md)
+
+To preview this redesign, switch to `codex/steel-glass-portfolio` before opening the homepage. GitHub Pages continues to use the configured publishing branch.
