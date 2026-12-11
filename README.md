@@ -1,6 +1,6 @@
 # Anshul Das | Data analytics and machine learning
 
-A static portfolio presenting seven selected projects, internship experience and a receipt extraction case study. The project links lead to the source repositories. A portrait introduction leads into a featured receipt benchmark and six additional projects. The featured study shows how many receipt totals each approach recovered. The receipt case study reports results from 100 held-out receipts. [Benchmark results](https://github.com/AnshulDas007/Receipt-Extraction-Benchmark/blob/main/docs/RESULTS.md)
+A static portfolio presenting seven selected projects, internship experience and a receipt extraction case study. The project links lead to the source repositories. After the portrait introduction, visitors can read about Anshul’s background and internship experience, then explore the featured receipt benchmark and six additional projects. The featured study shows how many receipt totals each approach recovered. The receipt case study reports results from 100 held-out receipts. [Benchmark results](https://github.com/AnshulDas007/Receipt-Extraction-Benchmark/blob/main/docs/RESULTS.md)
 
 ## Run on any computer
 
