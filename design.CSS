@@ -109,8 +109,9 @@ a:focus-visible { outline: 2px solid currentColor; outline-offset: 4px; }
 .portrait-frame img { display: block; width: 100%; height: 100%; object-fit: cover; border-radius: inherit; }
 .footer { display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 8px 24px; font-size: .875rem; }
 .section { padding-block: clamp(44px,5.5vw,80px); }
-#about, #experience, #projects { padding-block-end: 0; }
-#experience, #projects, #case-study { padding-block-start: clamp(32px, 4vw, 56px); }
+#about, #experience, #projects, #case-study { padding-block-end: 0; }
+#experience { padding-block-start: clamp(32px, 4vw, 56px); }
+#projects, #case-study, #contact { padding-block-start: clamp(40px, 5vw, 72px); }
 .section-header { margin-bottom: clamp(24px,3.5vw,54px); }
 .section-title { font-size: clamp(2.25rem,4.5vw,4.5rem); font-weight: 480; line-height: 1.06; letter-spacing: -.045em; text-wrap: balance; }
 .section-label { display: block; margin-bottom: 18px; font-weight: 500; line-height: 1.08; letter-spacing: -.04em; }
